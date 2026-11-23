@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Surprize</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Surprize</h1>
+    <p>
+      Solve each puzzle, then enter the puzzle number and the solution in the unlocker
+      below to unlock a puzzle piece. The unlocked file goes to your Downloads folder.
+    </p>
+    <p>Passwords 6 and 7 are purely numeric; all other passwords are purely letters.</p>
+    <p>
+      Use of Google to find information is permitted and recommended, but asking an LLM to
+      solve the puzzle for you is discouraged (it would ruin the fun).
+    </p>
+
+    <section id="unlocker" class="card">
+      <h2>Unlocker</h2>
+      <form id="unlock-form" autocomplete="off">
+        <label>Puzzle number <input id="puzzle-id" name="puzzle-id" required></label>
+        <label>Password <input id="password" name="password" required></label>
+        <button type="submit" id="unlock-button">Unlock</button>
+      </form>
+      <p id="unlock-status" role="status"></p>
+    </section>
+
+    <section id="puzzles"></section>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

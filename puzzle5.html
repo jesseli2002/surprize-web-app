@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Puzzle 5</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <p><a href="index.html">&larr; Back to all puzzles</a></p>
+    <h1>Puzzle 5</h1>
+    <section class="card">
+      <p>To verify you are human, please use this device to scan the displayed ArUco marker.</p>
+      <div id="marker" class="marker"></div>
+    </section>
+    <section class="card">
+      <button id="start-camera">Start camera</button>
+      <p id="p5-status" role="status"></p>
+      <canvas id="camera-view" hidden></canvas>
+    </section>
+  </main>
+  <!-- js-aruco2 (MIT), classic scripts: they define window.CV and window.AR -->
+  <script src="vendor/js-aruco2/package/src/cv.js"></script>
+  <script src="vendor/js-aruco2/package/src/aruco.js"></script>
+  <script type="module" src="puzzle5.js"></script>
+</body>
+</html>
